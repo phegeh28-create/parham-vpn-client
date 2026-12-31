@@ -221,7 +221,7 @@ class _AboutPageState extends State<AboutPage> {
             ],
           ),
         ),
-        const ArmanCredit(),
+        const LicenseLine(),
       ],
     );
   }
