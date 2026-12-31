@@ -10,7 +10,7 @@ class AppLocalizationsHu extends AppLocalizations {
   AppLocalizationsHu([String locale = 'hu']) : super(locale);
 
   @override
-  String get appTitle => 'پرهام وی‌پی‌ان';
+  String get appTitle => 'Import VPN';
 
   @override
   String get navOverview => 'Áttekintés';
@@ -1313,7 +1313,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'A macOS nem engedte, hogy az alkalmazás frissítse magát a(z) $version verzióra. Engedélyezze az Parham VPN-t itt: System Settings › Privacy & Security › App Management, vagy töltse le az új verziót.';
+    return 'A macOS nem engedte, hogy az alkalmazás frissítse magát a(z) $version verzióra. Engedélyezze az Import VPN-t itt: System Settings › Privacy & Security › App Management, vagy töltse le az új verziót.';
   }
 
   @override
@@ -1762,7 +1762,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get tunBusy =>
-      'Az Parham VPN egy másik példánya használja a TUN módot.';
+      'Az Import VPN egy másik példánya használja a TUN módot.';
 
   @override
   String get tunNoDriver =>
@@ -1789,11 +1789,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'Az Parham VPN telepíteni szeretné a TUN mód szolgáltatását.';
+      'Az Import VPN telepíteni szeretné a TUN mód szolgáltatását.';
 
   @override
   String get tunRemovePrompt =>
-      'Az Parham VPN el szeretné távolítani a TUN mód szolgáltatását.';
+      'Az Import VPN el szeretné távolítani a TUN mód szolgáltatását.';
 
   @override
   String tunRemoveFailed(String error) {

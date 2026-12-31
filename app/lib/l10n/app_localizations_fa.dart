@@ -10,7 +10,7 @@ class AppLocalizationsFa extends AppLocalizations {
   AppLocalizationsFa([String locale = 'fa']) : super(locale);
 
   @override
-  String get appTitle => 'پرهام وی‌پی‌ان';
+  String get appTitle => 'Import VPN';
 
   @override
   String get navOverview => 'نمای کلی';
@@ -1297,7 +1297,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'macOS اجازه نداد برنامه خودش را به نسخه $version به‌روز کند. در System Settings › Privacy & Security › App Management به پرهام وی‌پی‌ان اجازه دهید، یا نسخه جدید را دانلود کنید.';
+    return 'macOS اجازه نداد برنامه خودش را به نسخه $version به‌روز کند. در System Settings › Privacy & Security › App Management به Import VPN اجازه دهید، یا نسخه جدید را دانلود کنید.';
   }
 
   @override
@@ -1736,7 +1736,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get tunBusy =>
-      'حالت TUN را نسخه دیگری از پرهام وی‌پی‌ان استفاده می‌کند.';
+      'حالت TUN را نسخه دیگری از Import VPN استفاده می‌کند.';
 
   @override
   String get tunNoDriver =>
@@ -1763,11 +1763,11 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'برای حالت TUN، سرویس پرهام وی‌پی‌ان باید نصب شود.';
+      'برای حالت TUN، سرویس Import VPN باید نصب شود.';
 
   @override
   String get tunRemovePrompt =>
-      'برای حذف حالت TUN، سرویس پرهام وی‌پی‌ان باید حذف شود.';
+      'برای حذف حالت TUN، سرویس Import VPN باید حذف شود.';
 
   @override
   String tunRemoveFailed(String error) {

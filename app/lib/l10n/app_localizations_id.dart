@@ -10,7 +10,7 @@ class AppLocalizationsId extends AppLocalizations {
   AppLocalizationsId([String locale = 'id']) : super(locale);
 
   @override
-  String get appTitle => 'پرهام وی‌پی‌ان';
+  String get appTitle => 'Import VPN';
 
   @override
   String get navOverview => 'Ringkasan';
@@ -1305,7 +1305,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'macOS tidak mengizinkan aplikasi memperbarui dirinya ke versi $version. Izinkan Parham VPN di System Settings › Privacy & Security › App Management, atau unduh versi baru.';
+    return 'macOS tidak mengizinkan aplikasi memperbarui dirinya ke versi $version. Izinkan Import VPN di System Settings › Privacy & Security › App Management, atau unduh versi baru.';
   }
 
   @override
@@ -1748,7 +1748,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Layanan TUN lebih baru dari aplikasi ini. Perbarui aplikasi untuk memakai mode TUN.';
 
   @override
-  String get tunBusy => 'Salinan lain Parham VPN sedang memakai mode TUN.';
+  String get tunBusy => 'Salinan lain Import VPN sedang memakai mode TUN.';
 
   @override
   String get tunNoDriver =>
@@ -1775,10 +1775,10 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'Parham VPN ingin memasang layanan untuk mode TUN.';
+      'Import VPN ingin memasang layanan untuk mode TUN.';
 
   @override
-  String get tunRemovePrompt => 'Parham VPN ingin menghapus layanan mode TUN.';
+  String get tunRemovePrompt => 'Import VPN ingin menghapus layanan mode TUN.';
 
   @override
   String tunRemoveFailed(String error) {

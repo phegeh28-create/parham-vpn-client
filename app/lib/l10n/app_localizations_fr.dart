@@ -10,7 +10,7 @@ class AppLocalizationsFr extends AppLocalizations {
   AppLocalizationsFr([String locale = 'fr']) : super(locale);
 
   @override
-  String get appTitle => 'پرهام وی‌پی‌ان';
+  String get appTitle => 'Import VPN';
 
   @override
   String get navOverview => 'Aperçu';
@@ -1315,7 +1315,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String updateDeniedMac(String version) {
-    return 'macOS n\'a pas laissé l\'application se mettre à jour vers la version $version. Autorisez Parham VPN dans System Settings › Privacy & Security › App Management, ou téléchargez la nouvelle version.';
+    return 'macOS n\'a pas laissé l\'application se mettre à jour vers la version $version. Autorisez Import VPN dans System Settings › Privacy & Security › App Management, ou téléchargez la nouvelle version.';
   }
 
   @override
@@ -1767,7 +1767,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Le service TUN est plus récent que cette application. Mettez l\'application à jour pour utiliser le mode TUN.';
 
   @override
-  String get tunBusy => 'Une autre copie de Parham VPN utilise le mode TUN.';
+  String get tunBusy => 'Une autre copie de Import VPN utilise le mode TUN.';
 
   @override
   String get tunNoDriver =>
@@ -1794,11 +1794,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get tunInstallPrompt =>
-      'Parham VPN veut installer le service du mode TUN.';
+      'Import VPN veut installer le service du mode TUN.';
 
   @override
   String get tunRemovePrompt =>
-      'Parham VPN veut supprimer le service du mode TUN.';
+      'Import VPN veut supprimer le service du mode TUN.';
 
   @override
   String tunRemoveFailed(String error) {
