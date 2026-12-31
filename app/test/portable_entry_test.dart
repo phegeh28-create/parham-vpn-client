@@ -73,7 +73,7 @@ void main() {
     expect(await folder.apply(), folder.icon);
     final text = File(folder.entry).readAsStringSync();
     expect(text, contains('Exec="/home/u/arman-vpn/arman-vpn"\n'));
-    expect(text, contains('Name=Parham VPN\n'));
+    expect(text, contains('Name=Import VPN\n'));
     expect(text, contains('StartupWMClass=ir.paroond.parhamvpn\n'));
   });
 

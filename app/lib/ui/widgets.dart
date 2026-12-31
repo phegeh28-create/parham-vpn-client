@@ -38,10 +38,9 @@ class AppLogo extends StatelessWidget {
   );
 }
 
-/// A small credit line at the very end of Settings and About: this app is
-/// Parham's rebranded derivative of Arman VPN (GPL-3.0).
-class ArmanCredit extends StatelessWidget {
-  const ArmanCredit({super.key});
+/// A small license line at the very end of Settings and About.
+class LicenseLine extends StatelessWidget {
+  const LicenseLine({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -52,10 +51,10 @@ class ArmanCredit extends StatelessWidget {
         child: TextButton(
           onPressed: () => openLink(
             context,
-            'https://github.com/armanlife/arman-vpn-client',
+            'https://www.gnu.org/licenses/gpl-3.0.html',
           ),
           child: Text(
-            'بر پایهٔ آرمان وی‌پی‌ان · مجوز GPL-3.0',
+            'مجوز GPL-3.0',
             style: theme.textTheme.bodySmall?.copyWith(
               color: theme.colorScheme.onSurfaceVariant,
             ),
@@ -208,13 +207,13 @@ String locationName(AppLocalizations l, String code, String name) =>
 
 /// The phone home's colors: a deep navy night and the state's light.
 abstract final class Midnight {
-  static const top = Color(0xFF141B3D);
-  static const bottom = Color(0xFF070A18);
-  static const connected = Color(0xFF10D9A0);
+  static const top = Color(0xFF0C3B21);
+  static const bottom = Color(0xFF04120A);
+  static const connected = Color(0xFF2EE66B);
   static const busy = Color(0xFFFFB547);
-  static const error = Color(0xFFFF5C7A);
-  static const idle = Color(0xFF7C83FF);
-  static const muted = Color(0xFF9AA3C7);
+  static const error = Color(0xFFFF4D4D);
+  static const idle = Color(0xFFE8B93C);
+  static const muted = Color(0xFFA8C3B0);
 }
 
 /// A dark theme for the phone's home and its navigation bar, with the

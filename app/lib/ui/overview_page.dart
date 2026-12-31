@@ -2113,7 +2113,7 @@ class _PowerOrb extends StatelessWidget {
               width: ring,
               height: ring,
               decoration: BoxDecoration(
-                shape: BoxShape.circle,
+                borderRadius: BorderRadius.circular(ring * 0.32),
                 border: Border.all(
                   color: accent.withValues(alpha: on ? 0.55 : 0.28),
                   width: 1.5,
@@ -2129,7 +2129,7 @@ class _PowerOrb extends StatelessWidget {
               width: disc,
               height: disc,
               decoration: BoxDecoration(
-                shape: BoxShape.circle,
+                borderRadius: BorderRadius.circular(disc * 0.32),
                 gradient: LinearGradient(
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
@@ -2156,7 +2156,7 @@ class _PowerOrb extends StatelessWidget {
               ),
               child: Material(
                 type: MaterialType.transparency,
-                shape: const CircleBorder(),
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(disc * 0.32)),
                 clipBehavior: Clip.antiAlias,
                 child: InkWell(
                   autofocus: autofocus,

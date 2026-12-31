@@ -621,7 +621,7 @@ class _SettingsPageState extends State<SettingsPage> {
                       ),
                   ],
                 ),
-              const ArmanCredit(),
+              const LicenseLine(),
             ],
           );
         }
