@@ -1,4 +1,4 @@
-# پرهام وی‌پی‌ان
+# Import VPN
 
 کلاینت اندروید و دسکتاپ برای حساب فایرفاکس؛ ترافیک را از سرورهای موزیلا روی زیرساخت فستلی با تونل‌های امن اچ‌تی‌تی‌پی نسخهٔ یک، دو و سه رد می‌کند.
 
@@ -36,7 +36,7 @@
 
 ---
 
-# Parham VPN
+# Import VPN
 
 A rebranded derivative of [Arman VPN](https://github.com/armanlife/arman-vpn-client) by Parham, under the GPL-3.0 license (see [LICENSE](LICENSE)). It works with a Firefox Account and carries traffic through Mozilla's servers on Fastly infrastructure over secure HTTP/1.1, HTTP/2 and HTTP/3 tunnels, for Android, Windows, macOS and Linux.
 

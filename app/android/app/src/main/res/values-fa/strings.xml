@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">پرهام وی‌پی‌ان</string>
+    <string name="app_name">Import VPN</string>
     <string name="notification_channel">VPN</string>
     <string name="notification_connecting">در حال اتصال…</string>
     <string name="notification_no_network">اتصال اینترنت برقرار نیست</string>
