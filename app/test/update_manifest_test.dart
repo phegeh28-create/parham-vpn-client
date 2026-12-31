@@ -55,22 +55,22 @@ Future<String> fixture(
 Map<String, Object?> compactManifest(String base) {
   const files = {
     'android': {
-      'universal': 'Parham-VPN-Android-universal.apk',
-      'arm64-v8a': 'Parham-VPN-Android-arm64-v8a.apk',
-      'armeabi-v7a': 'Parham-VPN-Android-armeabi-v7a.apk',
-      'x86_64': 'Parham-VPN-Android-x86_64.apk',
+      'universal': 'Import-VPN-Android-universal.apk',
+      'arm64-v8a': 'Import-VPN-Android-arm64-v8a.apk',
+      'armeabi-v7a': 'Import-VPN-Android-armeabi-v7a.apk',
+      'x86_64': 'Import-VPN-Android-x86_64.apk',
     },
     'windows': {
-      'installer-x64': 'Parham-VPN-Windows-Setup-x64.exe',
-      'archive-x64': 'Parham-VPN-Windows-x64.zip',
+      'installer-x64': 'Import-VPN-Windows-Setup-x64.exe',
+      'archive-x64': 'Import-VPN-Windows-x64.zip',
     },
     'linux': {
-      'amd64': 'Parham-VPN-Linux-amd64.tar.gz',
-      'arm64': 'Parham-VPN-Linux-arm64.tar.gz',
+      'amd64': 'Import-VPN-Linux-amd64.tar.gz',
+      'arm64': 'Import-VPN-Linux-arm64.tar.gz',
     },
     'macos': {
-      'installer': 'Parham-VPN-macOS.dmg',
-      'archive': 'Parham-VPN-macOS.tar.gz',
+      'installer': 'Import-VPN-macOS.dmg',
+      'archive': 'Import-VPN-macOS.tar.gz',
     },
   };
   Map<String, Object?> platform(String os, String version) => {
@@ -157,13 +157,13 @@ void main() {
     () async {
       final assets = await fixture({
         for (final file in [
-          'Parham-VPN-Windows-x64.zip',
-          'Parham-VPN-Linux-amd64.tar.gz',
-          'Parham-VPN-macOS.tar.gz',
-          'Parham-VPN-Android-universal.apk',
+          'Import-VPN-Windows-x64.zip',
+          'Import-VPN-Linux-amd64.tar.gz',
+          'Import-VPN-macOS.tar.gz',
+          'Import-VPN-Android-universal.apk',
         ])
           'HEAD /v1.0.15/$file': (200, ''),
-        'HEAD /v1.0.16/Parham-VPN-Android-universal.apk': (200, ''),
+        'HEAD /v1.0.16/Import-VPN-Android-universal.apk': (200, ''),
       });
       final manifest = compactManifest(assets);
       final requests = <String>[];
@@ -189,7 +189,7 @@ void main() {
       ))!;
       expect(
         await downloadUrl(latest, os: 'android', abi: 'arm64-v8a'),
-        '$assets/v1.0.16/Parham-VPN-Android-arm64-v8a.apk',
+        '$assets/v1.0.16/Import-VPN-Android-arm64-v8a.apk',
       );
       expect(requests, List.filled(5, 'GET /updates.json'));
     },
@@ -604,8 +604,8 @@ void main() {
             'html_url': 'https://github.com/example/app/releases/tag/v1.2.3',
             'assets': [
               for (final name in [
-                'Parham-VPN-Windows-x64.zip',
-                'Parham-VPN-Windows-Setup-x64.exe',
+                'Import-VPN-Windows-x64.zip',
+                'Import-VPN-Windows-Setup-x64.exe',
                 'SHA256SUMS.txt',
                 'SHA256SUMS.txt.sig',
               ])
@@ -624,7 +624,7 @@ void main() {
       ))!;
       expect(
         release.installSource(os: 'windows')!['url'],
-        'https://downloads.example/Parham-VPN-Windows-x64.zip',
+        'https://downloads.example/Import-VPN-Windows-x64.zip',
       );
       expect(requests, ['GET /updates.json', 'GET /releases/latest']);
     },
@@ -641,7 +641,7 @@ void main() {
             'html_url': 'https://github.com/example/app/releases/tag/v1.2.3',
             'assets': [
               for (final name in [
-                'Parham-VPN-Android-universal.apk',
+                'Import-VPN-Android-universal.apk',
                 'SHA256SUMS.txt',
                 'SHA256SUMS.txt.sig',
               ])

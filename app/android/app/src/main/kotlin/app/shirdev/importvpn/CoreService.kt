@@ -1,4 +1,4 @@
-package ir.paroond.parhamvpn
+package app.shirdev.importvpn
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -482,9 +482,9 @@ class CoreService : VpnService() {
     }
 
     companion object {
-        const val ACTION_STOP = "ir.paroond.parhamvpn.STOP"
-        private const val ACTION_RECONNECT = "ir.paroond.parhamvpn.RECONNECT"
-        private const val ACTION_RESTART = "ir.paroond.parhamvpn.RESTART"
+        const val ACTION_STOP = "app.shirdev.importvpn.STOP"
+        private const val ACTION_RECONNECT = "app.shirdev.importvpn.RECONNECT"
+        private const val ACTION_RESTART = "app.shirdev.importvpn.RESTART"
         private const val PREFS = "vpn"
         private const val MODE = "app_mode"
         const val MODE_EXCLUDE = "exclude"

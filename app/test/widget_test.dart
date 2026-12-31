@@ -4367,19 +4367,19 @@ void main() {
           signatureUrl: 'https://cdn.example/signature',
           downloads: {
             'archive-x64': ReleaseDownload(
-              'Parham-VPN-Windows-x64.zip',
+              'Import-VPN-Windows-x64.zip',
               'https://cdn.example/package',
             ),
             'archive': ReleaseDownload(
-              'Parham-VPN-Windows-x64.zip',
+              'Import-VPN-Windows-x64.zip',
               'https://cdn.example/package',
             ),
             'amd64': ReleaseDownload(
-              'Parham-VPN-Windows-x64.zip',
+              'Import-VPN-Windows-x64.zip',
               'https://cdn.example/package',
             ),
             'arm64': ReleaseDownload(
-              'Parham-VPN-Windows-x64.zip',
+              'Import-VPN-Windows-x64.zip',
               'https://cdn.example/package',
             ),
           },
@@ -4387,7 +4387,7 @@ void main() {
       );
       await tester.pump();
       expect(api.downloadSources.single, {
-        'file': 'Parham-VPN-Windows-x64.zip',
+        'file': 'Import-VPN-Windows-x64.zip',
         'url': 'https://cdn.example/package',
         'checksums_url': 'https://cdn.example/sums',
         'signature_url': 'https://cdn.example/signature',

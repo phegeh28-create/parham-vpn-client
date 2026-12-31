@@ -15,7 +15,7 @@ const appVersion = String.fromEnvironment('APP_VERSION', defaultValue: '0.0.0');
 
 /// The GitHub repository, "owner/name", for the source link and the update
 /// check.
-const githubRepo = 'phegeh28-create/parham-vpn-client';
+const githubRepo = 'shirdev11/import-vpn';
 
 /// The update manifest and its mirror. A build may name others
 /// (--dart-define=UPDATE_MANIFEST_URL=..., UPDATE_MANIFEST_MIRROR=...) to
@@ -23,11 +23,11 @@ const githubRepo = 'phegeh28-create/parham-vpn-client';
 /// the one every installed app reads.
 const updateManifestUrl = String.fromEnvironment(
   'UPDATE_MANIFEST_URL',
-  defaultValue: 'https://raw.githubusercontent.com/phegeh28-create/parham-vpn-client/main/.github/updates.json',
+  defaultValue: 'https://raw.githubusercontent.com/shirdev11/import-vpn/main/.github/updates.json',
 );
 const updateManifestMirror = String.fromEnvironment(
   'UPDATE_MANIFEST_MIRROR',
-  defaultValue: 'https://cdn.jsdelivr.net/gh/phegeh28-create/parham-vpn-client@main/.github/updates.json',
+  defaultValue: 'https://cdn.jsdelivr.net/gh/shirdev11/import-vpn@main/.github/updates.json',
 );
 
 /// A release server used instead of GitHub, to try updates with a local
@@ -73,7 +73,7 @@ T? ownDownload<T>(
     downloads[archiveKey(os, platformVersion, packaging: '')];
 
 /// The name part of the release file that [os]'s app installs or downloads
-/// (`Parham-VPN-<version>-<part>`); a release that has it was built for
+/// (`Import-VPN-<version>-<part>`); a release that has it was built for
 /// [os]. null for another system.
 String? releaseFilePart(String os) => switch (os) {
   'windows' => 'Windows-x64.zip',
@@ -168,7 +168,7 @@ Future<Release?> checkForUpdate({
         ? 'https://github.com/$repo/releases'
         : '$srv/releases';
     final part = releaseFilePart(system);
-    final file = part == null ? 'SHA256SUMS.txt' : 'Parham-VPN-$part';
+    final file = part == null ? 'SHA256SUMS.txt' : 'Import-VPN-$part';
     if (!await _published(client, '$releases/download/v$wanted/$file')) {
       throw HttpException('version $wanted is not published yet');
     }
@@ -305,8 +305,8 @@ Future<Release?> _latestRelease(
     };
     final downloads = <String, Object?>{};
     for (final entry in parts.entries) {
-      final fixed = 'Parham-VPN-${entry.value}';
-      final versioned = 'Parham-VPN-$version-${entry.value}';
+      final fixed = 'Import-VPN-${entry.value}';
+      final versioned = 'Import-VPN-$version-${entry.value}';
       final file = assets.containsKey(fixed) ? fixed : versioned;
       if (assets.containsKey(file)) {
         downloads[entry.key] = {'file': file, 'url': assets[file]};

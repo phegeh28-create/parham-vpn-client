@@ -27,7 +27,7 @@ void main() {
     final text = File(entry.entry).readAsStringSync();
     expect(text, contains('Exec="/home/u/Apps/Arman VPN.AppImage"\n'));
     expect(text, contains('Icon=${entry.icon}\n'));
-    expect(text, contains('StartupWMClass=ir.paroond.parhamvpn\n'));
+    expect(text, contains('StartupWMClass=app.shirdev.importvpn\n'));
   });
 
   test('a moved AppImage is followed at its next start', () async {
@@ -62,7 +62,7 @@ void main() {
   });
 
   // The archive unpacked and run where it is: without an entry GNOME showed
-  // "Ir.paroond.parhamvpn" and a cog for the window.
+  // "App.shirdev.importvpn" and a cog for the window.
   test('a folder run where it was unpacked gets an entry too', () async {
     final folder = PortableEntry(
       program: '/home/u/arman-vpn/arman-vpn',
@@ -74,7 +74,7 @@ void main() {
     final text = File(folder.entry).readAsStringSync();
     expect(text, contains('Exec="/home/u/arman-vpn/arman-vpn"\n'));
     expect(text, contains('Name=Import VPN\n'));
-    expect(text, contains('StartupWMClass=ir.paroond.parhamvpn\n'));
+    expect(text, contains('StartupWMClass=app.shirdev.importvpn\n'));
   });
 
   test('a path is quoted as the Exec key needs', () {

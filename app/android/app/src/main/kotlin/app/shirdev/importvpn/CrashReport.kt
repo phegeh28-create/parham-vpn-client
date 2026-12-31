@@ -1,4 +1,4 @@
-package ir.paroond.parhamvpn
+package app.shirdev.importvpn
 
 import android.app.ActivityManager
 import android.app.ApplicationExitInfo

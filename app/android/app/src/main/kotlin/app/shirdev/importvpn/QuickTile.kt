@@ -1,4 +1,4 @@
-package ir.paroond.parhamvpn
+package app.shirdev.importvpn
 
 import android.app.PendingIntent
 import android.content.ComponentName

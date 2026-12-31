@@ -1,4 +1,4 @@
-package ir.paroond.parhamvpn
+package app.shirdev.importvpn
 
 import android.os.ParcelFileDescriptor
 
