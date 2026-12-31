@@ -848,7 +848,7 @@ void main() {
     addTearDown(core.dispose);
     const rawError =
         "Mozilla's security check refused this sign-in from here. "
-        'Sign in with the browser in the Parham VPN app instead.';
+        'Sign in with the browser in the Import VPN app instead.';
     final state = SignInState.fromJson({
       'email': 'me@example.com',
       'step': SignInStep.failed,
@@ -4707,7 +4707,7 @@ void main() {
       // The reason macOS' prompt shows, in the app's language.
       expect(
         service.prompt,
-        'Parham VPN wants to install the service for TUN mode.',
+        'Import VPN wants to install the service for TUN mode.',
       );
       expect(api.mode, 'tun');
       api.tun = {'state': 'on', 'installed': true};
@@ -4780,7 +4780,7 @@ void main() {
       expect(service.removals, 1);
       expect(
         service.prompt,
-        'Parham VPN wants to remove the service for TUN mode.',
+        'Import VPN wants to remove the service for TUN mode.',
       );
       expect(find.text('The TUN service was removed.'), findsOneWidget);
       expect(api.tun?['installed'], isFalse);
@@ -5059,7 +5059,7 @@ void main() {
           'The TUN service is newer than this app. Update the app to use TUN mode.',
           null,
         ),
-        ('busy', 'Another copy of Parham VPN is using TUN mode.', null),
+        ('busy', 'Another copy of Import VPN is using TUN mode.', null),
         (
           'no_driver',
           "The system's TUN driver isn't available. Restart the computer and try again.",
